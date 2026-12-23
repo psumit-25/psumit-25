@@ -2,7 +2,7 @@
 
 # Hi, I'm Sumit Kumar Pandey 👋
 
-### Aspiring AI/ML Engineer
+### AI/ML Engineer
 
 ## 💫 About Me
 
